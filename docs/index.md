@@ -17,6 +17,9 @@ hero:
 
 features:
   - title: ⚡️ SHA512 CRYPT
+    link: '/guide/sha512crypt'
   - title: 💡 SSHA
+    link: '/guide/ssha'
   - title: 💥 MD5
+    link: '/guide/md5'
 ---

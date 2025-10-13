@@ -2,7 +2,7 @@
   "name": "ldap-passwords",
   "type": "module",
   "version": "4.0.1",
-  "packageManager": "pnpm@10.12.1",
+  "packageManager": "bun@1.3.0",
   "description": "ldap-passwords offers secure password hashing and verification using LDAP password algorithms.",
   "author": {
     "name": "Gabriel 'DethDKN' Rosa",
@@ -42,15 +42,16 @@
     "release": "obuild && bumpp && sudo npm publish"
   },
   "devDependencies": {
-    "@dethdkn/eslint-config": "^3.0.1",
-    "@types/node": "^24.0.1",
+    "@dethdkn/eslint-config": "^4.0.1",
+    "@types/node": "^24.7.2",
     "@vercel/analytics": "^1.5.0",
-    "bumpp": "^10.1.1",
-    "eslint": "9.29.0",
+    "bumpp": "^10.3.1",
+    "eslint": "9.37.0",
     "obuild": "^0.2.1",
-    "tsx": "^4.20.3",
-    "typescript": "^5.8.3",
-    "vitepress": "1.6.3",
-    "vitest": "^3.2.3"
-  }
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitepress": "1.6.4",
+    "vitest": "^3.2.4"
+  },
+  "trustedDependencies": ["unrs-resolver"]
 }
