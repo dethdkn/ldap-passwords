@@ -7,7 +7,7 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
   sitemap: {
-    hostname: 'https://ldap-passwords.vercel.app',
+    hostname: 'https://ldap-passwords.pages.dev',
   },
   head: [
     ['meta', { name: 'theme-color', content: '#ecb732' }],

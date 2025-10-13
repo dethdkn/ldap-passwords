@@ -10,7 +10,7 @@
     "url": "https://rosa.dev.br"
   },
   "license": "MIT",
-  "homepage": "https://ldap-passwords.vercel.app",
+  "homepage": "https://ldap-passwords.pages.dev",
   "bugs": "https://github.com/dethdkn/ldap-passwords/issues",
   "keywords": [
     "sha512",
@@ -44,7 +44,6 @@
   "devDependencies": {
     "@dethdkn/eslint-config": "^4.0.1",
     "@types/node": "^24.7.2",
-    "@vercel/analytics": "^1.5.0",
     "bumpp": "^10.3.1",
     "eslint": "9.37.0",
     "obuild": "^0.2.1",
